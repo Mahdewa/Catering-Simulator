@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 177a18188262e0641bdec63ab9a12d0d, type: 3}
+  m_Name: TravelData
+  m_EditorClassIdentifier: 
+  locations:
+  - id: 0
+    displayName: Rumah
+    description: Rumah dan dapur utama untuk menyiapkan pesanan katering.
+    icon: {fileID: 0}
+    locationPrefab: {fileID: 111931054582051574, guid: f99b31a5b93d4ae47bdb9b4a42790975, type: 3}
+    isUnlocked: 1
+    customTravelDistance: 0
+  - id: 1
+    displayName: Toko Sayur
+    description: Tempat membeli bahan masakan dan sayuran segar.
+    icon: {fileID: 0}
+    locationPrefab: {fileID: 111931054582051574, guid: 2aa9194e91fcd8f4cb336e17dee47646, type: 3}
+    isUnlocked: 1
+    customTravelDistance: 0
+  - id: 2
+    displayName: Sawah
+    description: Area persawahan di pinggir desa.
+    icon: {fileID: 0}
+    locationPrefab: {fileID: 111931054582051574, guid: b8b228bb45c5dd24cb197da8f51a4f54, type: 3}
+    isUnlocked: 1
+    customTravelDistance: 0
+  - id: 3
+    displayName: Bengkel
+    description: Bengkel untuk merawat dan meng-upgrade kendaraan.
+    icon: {fileID: 0}
+    locationPrefab: {fileID: 111931054582051574, guid: a3be5ea5bf1c5d74ab6261d196d378dd, type: 3}
+    isUnlocked: 1
+    customTravelDistance: 0
+  - id: 4
+    displayName: Balai Desa
+    description: Pusat kegiatan dan acara warga desa.
+    icon: {fileID: 0}
+    locationPrefab: {fileID: 111931054582051574, guid: ce6ae3c2f790c5140af7dcb711049394, type: 3}
+    isUnlocked: 1
+    customTravelDistance: 0
+  - id: 5
+    displayName: Kebun Jati
+    description: Kawasan perkebunan jati di ujung desa.
+    icon: {fileID: 0}
+    locationPrefab: {fileID: 111931054582051574, guid: fb58f91833cf24b4899db73b6460334c, type: 3}
+    isUnlocked: 1
+    customTravelDistance: 0
